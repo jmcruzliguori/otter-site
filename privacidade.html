@@ -16,12 +16,16 @@
 <p>O que você anota no Otter fica no seu celular. O Otter não tem servidor, não tem cadastro, não exibe
 anúncios e não envia seus dados a quem faz o aplicativo.</p>
 <h2>Google Agenda</h2>
-<p>Quando você conecta, o aplicativo pede a permissão <code>calendar.events</code> e a usa somente para mostrar,
-criar, mudar e apagar compromissos da sua agenda principal, quando você pede.</p>
+<p>Quando você conecta, o aplicativo pede duas permissões:</p>
+<ul>
+<li><code>calendar.calendarlist.readonly</code>: só para ver quais agendas a sua conta tem, com o nome e a cor de cada uma.</li>
+<li><code>calendar.events</code>: para mostrar os compromissos dessas agendas e, quando você pede, criar, mudar e apagar
+nas agendas em que a sua conta tem permissão para isso.</li>
+</ul>
 <ul>
 <li>A conversa é direta entre o seu celular e o Google.</li>
 <li>A chave de acesso fica só na memória do aplicativo. A autorização é guardada pelo Google Play Services.</li>
-<li>A última consulta (compromissos e o nome da agenda, que costuma ser o seu e-mail) fica no celular, para ver
+<li>A última consulta (compromissos e os nomes e cores das agendas, que podem incluir o seu e-mail) fica no celular, para ver
 sem internet. Ela não entra na cópia de segurança.</li>
 <li>Esses dados não são vendidos, compartilhados, usados para anúncios nem para treinar inteligência artificial,
 e ninguém além de você os lê.</li>
@@ -29,15 +33,29 @@ e ninguém além de você os lê.</li>
 <p>O uso das informações recebidas das APIs do Google segue a
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>,
 incluindo os requisitos de uso limitado.</p>
+<h2>Dados de saúde (opcional)</h2>
+<p>Se você ligar o Health Connect, o Otter lê passos, distância, calorias, sono, peso, composição do corpo, metabolismo
+basal, treinos e batimentos em repouso, inclusive o histórico, se você autorizar. Ele só lê: não grava nada no
+Health Connect.</p>
+<p>Você também pode importar o arquivo ZIP exportado pelo aplicativo Zepp. O arquivo é aberto no próprio celular,
+e a senha dele não é guardada.</p>
+<ul>
+<li>Esses dados servem só para mostrar a você dentro do aplicativo.</li>
+<li>Eles ficam no celular. Não são enviados, vendidos, compartilhados, usados para anúncios nem para treinar
+inteligência artificial.</li>
+<li>Eles entram na cópia de segurança que você salvar.</li>
+</ul>
 <h2>Outras permissões</h2>
 <p>A leitura de notificações de bancos é opcional, vale só para os bancos que você escolher e é processada no
 próprio celular. As fotos que você adiciona também ficam no celular.</p>
 <h2>Como apagar</h2>
-<p>Em Ajustes › Integrações, "Desconectar" apaga do aplicativo o que veio da agenda, sem apagar nada no Google.
+<p>Em Mais › Ajustes › Conexões, "Desconectar" apaga do aplicativo o que veio da agenda, sem apagar nada no Google.
+No mesmo lugar, dá para desligar o Health Connect e apagar o que veio do relógio ou do ZIP.
 "Apagar tudo" remove os dados do aplicativo. Você também pode retirar o acesso em
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 <h2>Cópia de segurança</h2>
-<p>A cópia é um arquivo que você mesma ou você mesmo salva onde quiser. Ela não leva senhas nem acesso ao Google.</p>
+<p>A cópia é um arquivo que você salva onde quiser. Ela pode conter dados de dinheiro, fotos e saúde, então guarde em
+lugar seguro. Ela não leva acesso ao Google nem os compromissos da agenda.</p>
 <h2>Contato</h2>
 <p>Use o e-mail de suporte mostrado na tela de autorização do Google.</p>
 <nav><a href="./">Início</a> · <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos</a></nav>
